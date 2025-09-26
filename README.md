@@ -1,16 +1,68 @@
-## Hi there 👋
+# Аналитик данных | Business Analyst
 
-<!--
-**jidkost/jidkost** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👋 Обо мне
+Начинающий аналитик с фокусом на Data Analysis и Business Analysis. Имею опыт работы с SQL, Tableau, BPMN 2.0. В поиске позиции Junior Data Analyst / Business Analyst.
 
-Here are some ideas to get you started:
+## 🛠️ Технический стек
+- **Анализ данных:** SQL, Tableau
+- **Бизнес-анализ:** BPMN 2.0, моделирование бизнес-процессов
+- **Инструменты:** GitHub, Draw.io, DB Browser for SQLite, Tableau Public
+- **Базы данных:** SQLite, нормализация БД
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Портфолио проектов
+
+### 📊 Tableau & Визуализация данных
+**[Анализ продаж Superstore](https://github.com/jidkost/tableau-superstore-analysis)**
+- Создание интерактивных дашбордов в Tableau
+- Анализ KPI: объем продаж, прибыльность, динамика по кварталам
+- Визуализация на картах, работа с иерархиями данных
+
+### 🔄 BPMN & Бизнес-процессы
+**[Моделирование бизнес-процессов](https://github.com/jidkost/bpmn-business-processes)**
+- 4 учебных проекта по нотации BPMN 2.0
+- Моделирование процессов: маршрутизация звонков, онлайн-тесты, оффлайн-турниры, оформление сотрудников
+- Работа с Draw.io, проектирование end-to-end процессов
+
+### 🎵 SQL & Анализ данных
+**[Анализ данных Spotify](https://github.com/jidkost/spotify-data-analysis-sql)**
+- Анализ чартов Spotify с выявлением инсайтов
+- Решение проблем с конфликтующими именами столбцов
+- Агрегация данных для последующей визуализации
+
+**[Нормализация БД Spotify](https://github.com/jidkost/spotify-database-normalization)**
+- Преобразование денормализованной таблицы в реляционную схему
+- Нормализация, создание 5 связанных таблиц
+- Оптимизация производительности через партиционирование
+
+## 📈 Ключевые навыки
+
+### SQL
+- Написание простых запросов (JOIN, агрегатные функции, подзапросы)
+- Нормализация баз данных, проектирование схем
+- Оптимизация производительности запросов
+- Работа с SQLite, MySQL, DB Browser
+
+### Tableau
+- Создание интерактивных дашбордов
+- Работа с KPI и бизнес-метриками
+- Визуализация на картах, построение графиков
+- Настройка фильтров и параметров
+
+### BPMN 2.0
+- Моделирование бизнес-процессов
+- Работа с событиями, шлюзами, дорожками
+- Проектирование процессов интеграции систем
+
+## 🎓 Образование
+- **[BI разработчик. Основы работы в Tableau](https://stepik.org/56280)** - Stepik
+- **[Нотация BPMN 2.0 с нуля](https://stepik.org/209477)** - Stepik
+- **[Интерактивный тренажер по SQL](https://stepik.org/63054)** - Stepik
+
+## 📞 Контакты
+- **Email:** lanert.lena@gmail.com
+- **Telegram:** @PlayfulGrivel
+- **LinkedIn:** [Елена Ланерт](www.linkedin.com/in/елена-ланерт-25168a80)
+- **GitHub:** [github.com/jidkost](https://github.com/jidkost)
+
+## 🔍 Статус
+В активном поиске позиции Junior Data Analyst / Business Analyst. Открыта к предложениям о сотрудничестве и стажировках.
